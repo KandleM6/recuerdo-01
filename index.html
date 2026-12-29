@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro Recuerdo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="scrapbook">
+
+    <!-- PORTADA -->
+    <header class="portada">
+      <div class="washi-tape"></div>
+      <span class="fecha">14 de Febrero, 2026</span>
+      <h1>Nosotros</h1>
+      <p class="subtitulo">Pequeños instantes que quiero guardar para siempre.</p>
+    </header>
+
+    <!-- VIDEO PRINCIPAL (VERTICAL) -->
+    <section class="bloque-video">
+      <div class="polaroid polaroid-video">
+        <div class="tape-corner top-left"></div>
+        <div class="tape-corner top-right"></div>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/IX2z5kUYmso?rel=0&modestbranding=1"
+            title="Video del recuerdo"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="caption">Nuestro momento favorito en movimiento</p>
+      </div>
+    </section>
+
+    <!-- COLLAGE POLAROID -->
+    <section class="seccion">
+      <h2 class="titulo-seccion">Nuestras fotos</h2>
+      <p class="hint">Toca cualquier foto para verla en grande</p>
+
+      <div class="collage">
+        <figure class="polaroid rot-izq" data-caption="El día que empezó todo ❤️">
+          <img src="img/foto1.jpg" alt="Recuerdo 1" loading="lazy">
+          <figcaption class="caption">El cariño que nos tenemos ❤️</figcaption>
+        </figure>
+
+        <figure class="polaroid rot-der" data-caption="Risas que nunca se olvidan">
+          <img src="img/foto2.jpg" alt="Recuerdo 2" loading="lazy">
+          <figcaption class="caption">Un día en casa</figcaption>
+        </figure>
+
+        <figure class="polaroid rot-izq-suave" data-caption="Nuestra escapada favorita">
+          <img src="img/foto3.jpg" alt="Recuerdo 3" loading="lazy">
+          <figcaption class="caption">Salida "tranqui"</figcaption>
+        </figure>
+
+        <figure class="polaroid rot-der-suave" data-caption="Siempre contigo">
+          <img src="img/foto4.jpg" alt="Recuerdo 4" loading="lazy">
+          <figcaption class="caption">Siempre contigo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MENSAJES BONITOS (NOTAS INTERACTIVAS) -->
+    <section class="seccion">
+      <h2 class="titulo-seccion">Notitas para ti</h2>
+      <p class="hint">Toca cada nota para abrirla</p>
+
+      <div class="notas-grid">
+        <button class="postit amarillo" type="button">
+          <span class="postit-titulo">📌 Lo que más amo de ti</span>
+          <span class="postit-texto">Tu forma de hacerme reír incluso en los días más pesados. Eres mi lugar seguro.</span>
+        </button>
+
+        <button class="postit rosa" type="button">
+          <span class="postit-titulo">💌 Ábreme cuando me extrañes</span>
+          <span class="postit-texto">Mira la foto de este cuadro y recuerda que estoy pensando en ti. Muy pronto nos vemos.</span>
+        </button>
+
+        <button class="postit verde" type="button">
+          <span class="postit-titulo">✨ Nuestra promesa</span>
+          <span class="postit-texto">Seguir coleccionando viajes, comidas ricas y recuerdos como este por muchos años más.</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- CARTA FINAL -->
+    <section class="carta">
+      <p>
+        "Gracias por cada momento compartido. Este recuerdo es solo una pequeña muestra de lo feliz que me haces todos los días."
+      </p>
+      <span class="firma">— Con todo mi cariño</span>
+    </section>
+
+    <footer class="marca">
+      Tu Marca · Recuerdos que cobran vida
+    </footer>
+
+  </main>
+
+  <!-- VISOR DE FOTOS (LIGHTBOX) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <img id="lightboxImg" src="" alt="Foto ampliada">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
